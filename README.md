@@ -9,10 +9,10 @@
 
 This project analyzes Amazon's top-selling books across three years (2023–2025) using a manually curated Kaggle dataset. Key questions explored:
 
-- Which genres exploded in popularity (e.g., Romantasy in 2024–2025)?
+- Which genres exploded in popularity?
 - Which authors consistently dominated the charts?
-- How do ratings, review volume, price, and format (Hardcover vs. Kindle) evolve over time?
-- What features most strongly predict high reader engagement (review count)?
+- How do ratings, review volume, price, and format evolve over time?
+- What features most strongly predict high reader engagement?
 
 The analysis includes **EDA**, **feature engineering**, **visualizations**, and a basic **predictive model** (Random Forest for review volume).
 
@@ -20,9 +20,17 @@ Perfect showcase for: data cleaning, storytelling with visuals, trend analysis, 
 
 ## Dataset
 
-- **Source**: [Top Selling Books Data (2023-2025)](https://www.kaggle.com/datasets/thedrzee/top-selling-books-data2023-2025) by thedrzee on Kaggle
-- **Description**: This dataset provides a comprehensive analysis of book market dynamics, offering three yearly snapshots of the top best-selling books from 2023, 2024, and 2025. It is a valuable resource for studying how literary popularity shifts, identifying recurring authors like Sarah J. Maas and Rebecca Yarros, and tracking the dominance of genres such as "Romantasy" and psychological thrillers.
-- **Files**: 3 CSVs (one per year: e.g., books_2023.csv, books_2024.csv, books_2025.csv) or a combined file.
+- **Source**: [Best-Selling Books (2023-2025)](https://www.kaggle.com/datasets/malaklahyani/best-selling-books-20232025/data) by Malak Lahyani on Kaggle
+- **Description**: This dataset contains three yearly snapshots of best-selling books from 2023, 2024, and 2025.
+It can be used to study trends in book popularity, author recurrence, category dominance, and rank stability across years.
+The data was manually collected from publicly available Amazon Best Seller rankings and is intended for educational and analytical purposes.
+This dataset is not affiliated with or endorsed by Amazon.
+- **Files**: 
+  - best selling books 2023.csv
+  - best selling books 2024.csv
+  - best selling books 2025.csv
+  - best selling books total.csv
+
 - **Columns** (approximate based on dataset description):
   - Book name
   - Author
@@ -35,7 +43,7 @@ Perfect showcase for: data cleaning, storytelling with visuals, trend analysis, 
   - Publishing date
   - Genre (e.g., Romantasy, Self-Help, Thriller, Fiction)
 - **Time period**: 2023–2025 (Amazon rankings)
-- **Rows**: ~150–500 total (varies by exact files)
+- **Rows**: ~100
 - **License**: Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)
 
 ## Tech Stack
@@ -46,19 +54,18 @@ Perfect showcase for: data cleaning, storytelling with visuals, trend analysis, 
   - matplotlib & seaborn (visualizations)
   - scikit-learn (modeling & evaluation)
   - numpy
-- **Environment**: Jupyter Notebook (recommended) or Google Colab
+- **Environment**: Jupyter Notebook via VS code
 - **Optional extras**: plotly (interactive plots), streamlit (simple dashboard)
 
 ## Project Structure
 amazon-best-sellers-2023-2025/  
-├── data/                     # Put downloaded CSVs here (gitignore large files or use .csv example)   
-│   ├── books_2023.csv  
-│   ├── books_2024.csv  
-│   └── books_2025.csv  
+├── data/                     
+│   ├── best_sellin_books_2023.csv  
+│   ├── best_sellin_books_2024.csv  
+│   └── best_sellin_books_2025.csv  
 ├── notebooks/  
-│   └── Top_Books_Analysis_2023-2025.ipynb   # Main analysis notebook  
-├── images/                   # Saved plots & visuals for README  
-├── requirements.txt  
+│   └── Top_Books_Analysis_2023-2025.ipynb 
+├── images/                     
 ├── README.md  
 └── .gitignore  
 
@@ -103,7 +110,7 @@ Sentiment analysis on review snippets (if expanded dataset)
 Deploy model as a simple web app: "Will your book get high engagement?"  
 
 ## Acknowledgments
-Dataset: thedrzee on Kaggle  
+Dataset: Malak Lahyani on Kaggle  
 Inspiration: Tracking cultural reading trends in the post-TikTok/BookTok era  
 
 ## License
