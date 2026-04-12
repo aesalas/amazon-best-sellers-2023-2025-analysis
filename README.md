@@ -97,8 +97,7 @@ amazon-best-sellers-2023-2025/
   ```
 
 ## Key Findings 
-TBD
-
+This analysis of Amazon best-selling products from 2023 to 2025 reveals that marketplace success is driven more by visibility and momentum than product quality alone. Across multiple categories, top-performing products consistently fall within a competitive mid-to-low price range, reinforcing Amazon’s volume-driven nature. While high ratings are common among best sellers, the data shows that review volume is a stronger indicator of ranking, highlighting the importance of social proof and sustained customer engagement. Additionally, clear seasonal trends and category dominance (such as Books, Electronics, and Home & Kitchen) demonstrate predictable shifts in consumer demand, while the presence of both branded and private-label products indicates that optimization and pricing strategy can outweigh brand recognition. Overall, the findings emphasize that success on Amazon depends on a combination of pricing, review velocity, and strategic positioning within high-demand categories.
 
 ## Visual Highlights
 Top Authors   
