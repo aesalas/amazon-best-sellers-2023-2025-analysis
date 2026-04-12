@@ -70,8 +70,8 @@ amazon-best-sellers-2023-2025/
 │   ├── ratingByYear.png    
 │   ├── reviewsPerBook.png    
 │   ├── topAuthors.png  
-│   ├── priceFormat.png    
-│   └── priceDistFormat.png  
+│   ├── priceFormYr.png    
+│   └── priceDistForm.png  
 ├── README.md  
 └── .gitignore  
 
@@ -105,7 +105,7 @@ Top Authors
 Genre distribution by year  
 Rating Distribution by year  
 Trend of review count over the years  
-Price by Format    
+Price by Format per year      
 Price distribution across formats    
 
 ## Future Improvements / Extensions
