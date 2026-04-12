@@ -60,18 +60,18 @@ This dataset is not affiliated with or endorsed by Amazon.
 ## Project Structure
 amazon-best-sellers-2023-2025/  
 ├── data/                     
-│   ├── best_sellin_books_2023.csv  
+│   ├── best_sellin_books_2023.csv   
 │   ├── best_sellin_books_2024.csv  
-│   └── best_sellin_books_2025.csv  
-├── notebooks/  
-│   └── Top_Books_Analysis_2023-2025.ipynb 
-├── images/ 
-│   ├── genrePopByYear.png 
-│   ├── ratingByYear.png  
-│   ├── reviewsPerBook.png  
-│   ├── topAuthors.png
-│   ├── priceFormat.png  
-│   └── priceDistFormat.png
+│   └── best_sellin_books_2025.csv     
+├── notebooks/    
+│   └── Top_Books_Analysis_2023-2025.ipynb   
+├── images/   
+│   ├── genrePopByYear.png   
+│   ├── ratingByYear.png    
+│   ├── reviewsPerBook.png    
+│   ├── topAuthors.png  
+│   ├── priceFormat.png    
+│   └── priceDistFormat.png  
 ├── README.md  
 └── .gitignore  
 
@@ -101,12 +101,12 @@ TBD
 
 
 ## Visual Highlights
-Top Authors 
-Genre distribution by year
-Rating Distribution by Year
-Trend of review count over years
-Price by Format  
-Price distribution across formats  
+Top Authors   
+Genre distribution by year  
+Rating Distribution by year  
+Trend of review count over the years  
+Price by Format    
+Price distribution across formats    
 
 ## Future Improvements / Extensions
 Add sales proxies or external data (e.g., Goodreads API)  
