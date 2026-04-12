@@ -65,7 +65,13 @@ amazon-best-sellers-2023-2025/
 │   └── best_sellin_books_2025.csv  
 ├── notebooks/  
 │   └── Top_Books_Analysis_2023-2025.ipynb 
-├── images/                     
+├── images/ 
+│   ├── genrePopByYear.png 
+│   ├── ratingByYear.png  
+│   ├── reviewsPerBook.png  
+│   ├── topAuthors.png
+│   ├── priceFormat.png  
+│   └── priceDistFormat.png
 ├── README.md  
 └── .gitignore  
 
@@ -91,14 +97,14 @@ amazon-best-sellers-2023-2025/
   ```
 
 ## Key Findings 
-
+TBD
 
 
 ## Visual Highlights
-Genre Trends Over Time  
-Genre distribution by year – notice Romantasy surge  
-Top Authors  
-Most frequent top-selling authors 2023–2025  
+Top Authors 
+Genre distribution by year
+Rating Distribution by Year
+Trend of review count over years
 Price by Format  
 Price distribution across formats  
 
